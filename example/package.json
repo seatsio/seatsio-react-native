@@ -16,7 +16,7 @@
     "react-native-webview": "14.0.1"
   },
   "devDependencies": {
-    "@babel/core": "7.29.16",
+    "@babel/core": "7.29.21",
     "@react-native/metro-config": "0.88.1",
     "@seatsio/seatsio-types": "6.45.0",
     "@types/react": "19.3.3",
